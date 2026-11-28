@@ -1,0 +1,25 @@
+Example Co raises $40M Series B. Read the announcement.
+
+The security platform for modern teams.
+Example Co helps you see every vendor your company depends on.
+
+Trusted by fast-growing companies
+[logos: Alpha, Beta, Gamma, Delta]
+
+"We finally have one place to see our vendors." Head of IT
+"Setup took an afternoon." Security Engineer
+"Great product, great team." CISO
+
+Your vendors are your attack surface.
+Every new tool your teams adopt adds a supplier you have never reviewed. Spreadsheets and annual questionnaires cannot keep up, and security teams find out about a new vendor after the contract is signed.
+
+How it works
+Example Co connects to your finance and single sign-on systems, read-only, and builds a vendor inventory from what you actually pay for and log in to. No agents, no questionnaires to send first.
+
+Built for security and procurement teams at companies with 200 to 5,000 employees.
+
+Results
+Northwind Health found 38% more vendors than its spreadsheet listed in the first week.
+"We cut vendor reviews from 14 days to 4." Dana Lee, Head of Security, Northwind Health
+
+Pricing starts at $12,000 a year. Start a 14-day trial.

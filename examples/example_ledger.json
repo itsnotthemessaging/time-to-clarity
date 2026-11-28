@@ -1,0 +1,33 @@
+{
+  "vendor": "Example Co",
+  "url": "https://example.com/",
+  "as_of": "2026-11-27",
+  "words": 190,
+  "proof": [
+    {"claim": "Northwind Health found 38% more vendors than its spreadsheet listed in the first week", "type": "outcome", "attribution": "company", "where": "visible"},
+    {"claim": "Dana Lee, Head of Security, Northwind Health: vendor reviews cut from 14 days to 4", "type": "outcome", "attribution": "named", "where": "visible"},
+    {"claim": "Head of IT: one place to see our vendors", "type": "voice", "attribution": "role", "where": "visible"},
+    {"claim": "Security Engineer: setup took an afternoon", "type": "voice", "attribution": "role", "where": "visible"},
+    {"claim": "Review-site rating on the review site's own page (checked)", "type": "third_party", "where": "offsite", "verified": true}
+  ],
+  "consistency": [],
+  "candor": [
+    {"statement": "States the company size it is built for (200 to 5,000 employees)", "kind": "limit", "where": "visible"}
+  ],
+  "transparency": {
+    "price": {"level": "full", "where": "visible", "note": "From $12,000 a year"},
+    "docs": {"level": "none", "where": "visible", "note": "No public documentation"},
+    "access": {"level": "full", "where": "visible", "note": "14-day trial"},
+    "external": {"level": "none", "where": "visible", "available_level": "full", "note": "Review site exists but isn't linked"}
+  },
+  "specifics": [
+    {"item": "Read-only connection to finance and single sign-on systems", "kind": "mechanism", "where": "visible"},
+    {"item": "No agents, no questionnaires", "kind": "mechanism", "where": "visible"},
+    {"item": "38% more vendors in the first week", "kind": "number", "where": "visible"},
+    {"item": "14 days to 4", "kind": "number", "where": "visible"}
+  ],
+  "restraint": {
+    "unsupported": ["The security platform for modern teams"],
+    "fear": []
+  }
+}
